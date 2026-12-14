@@ -22,6 +22,7 @@ skills/
 | [`maintain-agents-md`](skills/maintain-agents-md/) | 创建、更新、重组或审查仓库的 `AGENTS.md` 及其指令层级，使持久规则范围明确、精简且可验证。 |
 | [`maintain-js-package-docs`](skills/maintain-js-package-docs/) | 在开发公共 JavaScript 或 TypeScript 包时，同步维护 README、随包文档、示例以及 JSDoc/TSDoc，使文档与发布代码和版本保持一致。 |
 | [`subagents-develop`](skills/subagents-develop/) | 在隔离的 Git 分支和 worktree 中编排开发、修复或重构任务，并在适合时并行派发多个 Agent 后收束成果。 |
+| [`t3-handoff-wt-session`](skills/t3-handoff-wt-session/) | 仅在显式调用时，将讨论交接到 T3 Code 的独立工作树会话，核实接收后自动申请完成原会话。 |
 
 ## 使用方式
 
