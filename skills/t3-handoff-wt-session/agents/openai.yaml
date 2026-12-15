@@ -1,8 +1,0 @@
-interface:
-  # 中文：T3 新工作树会话
-  display_name: "T3 Worktree Session"
-  # 中文：将讨论交接到独立工作树，新会话确认接收后自动完成原会话
-  short_description: "Hand off to a new worktree and settle the original on receipt"
-
-policy:
-  allow_implicit_invocation: false

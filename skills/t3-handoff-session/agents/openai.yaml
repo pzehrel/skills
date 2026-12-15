@@ -1,0 +1,8 @@
+interface:
+  # 中文：T3 会话交接
+  display_name: "T3 Session Handoff"
+  # 中文：跨项目交接讨论，按分支或路径复用工作树
+  short_description: "Hand off across projects and reuse worktrees by branch or path"
+
+policy:
+  allow_implicit_invocation: false
