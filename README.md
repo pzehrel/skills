@@ -17,7 +17,7 @@ skills/
 
 | Skill | 作用 |
 | --- | --- |
-| [`t3-handoff-wt-session`](skills/t3-handoff-wt-session/) | 仅在显式调用时，将讨论交接到 T3 Code 的独立工作树会话，核实接收后自动申请完成原会话。 |
+| [`t3-handoff-session`](skills/t3-handoff-session/) | 仅在显式调用时，将讨论交接到 T3 Code 的新会话，默认沿用同项目的非主分支工作树，也可跨项目按分支或路径选择工作树。核实接收后自动申请完成原会话。 |
 
 ## 使用方式
 
